@@ -16,6 +16,14 @@ PHI is being developed for the Pi Network. For now, Pi Network is the only netwo
 
 Token issuance details, including issuer, distributor, supply and distribution, will be published after testing on Pi Testnet.
 
-# 📄 White Paper
+## Proposed utility
 
-Read the [Project White Paper](./whitepaper.md).
+The initial product direction is an educational Pi app about Phi and the golden ratio, with lessons, missions, challenges, progress tracking and PHI rewards for verified learning and participation.
+
+PHI has not been launched on Pi Mainnet. The project is following a product-first path: build and test on Pi Testnet before preparing any Mainnet launch.
+
+## Project documents
+
+- [Whitepaper draft](./whitepaper.md)
+- [Roadmap](./ROADMAP.md)
+- [Pi Testnet repository](https://github.com/v4lm1r83/tokenphitestnet)
