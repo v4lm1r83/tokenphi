@@ -8,7 +8,7 @@ PHI (Φ) is a token project being developed for the Pi Network. Pi Network is th
 - [x] Main GitHub repository organized
 - [x] Initial utility approved: an educational app about Phi and the golden ratio, with lessons, missions, challenges and PHI rewards
 - [x] Whitepaper draft published
-- [ ] Official PHI icon
+- [x] Official PHI logo published in `assets/`
 - [ ] Supply and distribution approved
 - [ ] PHI created and verified on Pi Testnet
 - [ ] `pi.toml` published and token recognized by Pi Wallet on Testnet
@@ -21,7 +21,7 @@ PHI (Φ) is a token project being developed for the Pi Network. Pi Network is th
 
 - Organize documentation and public links
 - Publish the whitepaper draft
-- Define the official visual identity and token icon
+- Publish the official logo and visual identity
 - Define the first version of the educational app
 
 ## Phase 2 — Token design
