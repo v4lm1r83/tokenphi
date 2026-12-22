@@ -1,6 +1,6 @@
 # PHI Token Whitepaper
 
-**Version 0.1 — Draft**
+**Version 0.2 — Draft**
 **Network:** Pi Network
 **Token:** PHI (Φ)
 **Status:** In development and preparation for Pi Testnet
@@ -46,20 +46,34 @@ Missions and challenges will be implemented in the application and validated by 
 
 Anti-abuse controls are required, including one-time mission completion where appropriate, daily or seasonal reward caps, server-side answer validation and monitoring for automated or repeated abuse.
 
-## 5. Token design to be finalized
+## 5. Token supply and distribution
 
-The following items are **not final yet** and must be approved and published before definitive issuance:
+The planned maximum supply is fixed at **161,803,398 PHI**, derived from φ ≈ 1.6180339887 × 100,000,000 and rounded down to a whole number of tokens.
 
-- Maximum supply
-- Initial issuance
-- Allocation for community and learning rewards
-- Allocation for liquidity
-- Allocation for development
-- Allocation for reserve
-- Issuance rules
-- Whether and when the issuer account will be locked
+| Allocation | Percentage | Amount |
+|---|---:|---:|
+| App rewards — lessons, missions and challenges | 50% | 80,901,699 PHI |
+| Ecosystem and partnerships | 20% | 32,360,680 PHI |
+| Future liquidity | 15% | 24,270,510 PHI |
+| Team and development | 10% | 16,180,340 PHI |
+| Project reserve | 5% | 8,090,169 PHI |
+| **Total** | **100%** | **161,803,398 PHI** |
 
-No supply or allocation number should be treated as official until it is published in an updated version of this document.
+### Allocation rules
+
+- **App rewards (50%)** will be released gradually for verified learning and participation, with per-user and per-period caps enforced by the backend.
+- **Ecosystem and partnerships (20%)** may support content, translations, schools, communities and future integrations.
+- **Future liquidity (15%)** is reserved for an official Pi launch mechanism, such as Launchpad or DEX liquidity, under the Pi rules in force at that time.
+- **Team and development (10%)** will use gradual vesting over 24 to 36 months, beginning only after the application is working. The exact vesting schedule must be published before any Mainnet launch.
+- **Project reserve (5%)** may cover contingencies, audits and operating costs, with public reporting of its use.
+
+### Issuance rules
+
+- The supply is fixed: after the initial issuance, no new PHI should be created.
+- Issuer and distributor wallets must remain separate.
+- The distributor wallet pays app rewards; public wallet addresses and transaction records should be published.
+- Locking the issuer account after issuance will be evaluated and documented before Mainnet, subject to Pi Network rules and tooling.
+- Pi Testnet will use a separate, small test issuance. Testnet PHI and Test-Pi have no Mainnet value and are not part of the Mainnet supply above.
 
 ## 6. Development plan
 
@@ -67,7 +81,7 @@ No supply or allocation number should be treated as official until it is publish
 
 - Organize the GitHub repositories and documentation
 - Publish this whitepaper draft
-- Create the official PHI icon and visual identity
+- Publish the official PHI logo
 - Define the first version of the educational app
 
 ### Phase 2 — Pi Testnet
@@ -90,7 +104,7 @@ No supply or allocation number should be treated as official until it is publish
 
 ### Phase 4 — Mainnet preparation
 
-- Complete the whitepaper and tokenomics
+- Complete the whitepaper and publish the exact vesting schedule
 - Publish the official website
 - Demonstrate a working product and real utility
 - Review the current Pi Launchpad rules before any Mainnet launch
@@ -117,6 +131,7 @@ No supply or allocation number should be treated as official until it is publish
 - Main repository: https://github.com/v4lm1r83/tokenphi
 - Roadmap: https://github.com/v4lm1r83/tokenphi/blob/main/ROADMAP.md
 - Testnet repository: https://github.com/v4lm1r83/tokenphitestnet
+- Official logo: https://github.com/v4lm1r83/tokenphi/blob/main/assets/phi-logo.png
 
 ## 10. Conclusion
 
