@@ -9,7 +9,7 @@ PHI (Φ) is a token project being developed for the Pi Network. Pi Network is th
 - [x] Initial utility approved: an educational app about Phi and the golden ratio, with lessons, missions, challenges and PHI rewards
 - [x] Whitepaper draft published
 - [x] Official PHI logo published in `assets/`
-- [x] Supply and distribution approved: 161,803,398 PHI — 50% app rewards, 20% ecosystem, 15% future liquidity, 10% team/development with vesting, 5% reserve
+- [x] Supply and distribution approved: 161,803,398 PHI — 50% app rewards, 20% ecosystem, 15% future liquidity, 10% team/development, 5% reserve
 - [ ] PHI created and verified on Pi Testnet
 - [ ] `pi.toml` published and token recognized by Pi Wallet on Testnet
 - [ ] Pi Testnet app registered in the Pi Developer Portal
@@ -28,7 +28,6 @@ PHI (Φ) is a token project being developed for the Pi Network. Pi Network is th
 
 - Maximum supply approved: 161,803,398 PHI
 - Allocations approved: 50% app rewards, 20% ecosystem and partnerships, 15% future liquidity, 10% team and development, 5% project reserve
-- Publish the exact team vesting schedule before any Mainnet launch
 - Define issuer-locking rules before definitive issuance
 
 ## Phase 3 — Pi Testnet
