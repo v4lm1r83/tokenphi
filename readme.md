@@ -10,9 +10,11 @@ Phi is not just a number, it is the breath of the Creator, a secret harmony that
 
 Whoever dares to understand Phi does not simply unravel a formula: a veil or veil of the sacred. He enters the temple of divine geometry, where the universe reveals, in its essence, that all is order.
 
-# Contract on Worldcoin chain
+## Network
 
-# 0x9bD949F070adf0eed6Ed21bE5667C7C30C57ABbC
+PHI is being developed for the Pi Network. For now, Pi Network is the only network planned for this project.
+
+Token issuance details, including issuer, distributor, supply and distribution, will be published after testing on Pi Testnet.
 
 # 📄 White Paper
 
