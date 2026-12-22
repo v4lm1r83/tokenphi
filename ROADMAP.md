@@ -6,9 +6,9 @@ PHI (Φ) is a token project being developed for the Pi Network. Pi Network is th
 
 - [x] Concept defined around Phi, the golden number and the golden ratio
 - [x] Main GitHub repository organized
-- [x] Initial utility direction defined: an educational app about Phi and the golden ratio, with lessons, challenges and PHI rewards
+- [x] Initial utility approved: an educational app about Phi and the golden ratio, with lessons, missions, challenges and PHI rewards
+- [x] Whitepaper draft published
 - [ ] Official PHI icon
-- [ ] Whitepaper completed
 - [ ] Supply and distribution approved
 - [ ] PHI created and verified on Pi Testnet
 - [ ] `pi.toml` published and token recognized by Pi Wallet on Testnet
@@ -20,7 +20,7 @@ PHI (Φ) is a token project being developed for the Pi Network. Pi Network is th
 ## Phase 1 — Foundation
 
 - Organize documentation and public links
-- Publish the whitepaper structure
+- Publish the whitepaper draft
 - Define the official visual identity and token icon
 - Define the first version of the educational app
 
@@ -45,7 +45,7 @@ PHI (Φ) is a token project being developed for the Pi Network. Pi Network is th
 ## Phase 4 — Pi app
 
 - Register the Testnet app in the Pi Developer Portal
-- Build lessons, challenges and rewards
+- Build lessons, missions, challenges and progress tracking
 - Integrate Pi authentication
 - Test the complete user flow in Pi Browser/Sandbox
 - Collect feedback from initial users
