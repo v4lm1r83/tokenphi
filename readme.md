@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/phi-logo-512.png" alt="PHI Token logo" width="220">
+</p>
+
 ## Official PHI Token Repository
 
 # Φ phi
@@ -27,3 +31,4 @@ PHI has not been launched on Pi Mainnet. The project is following a product-firs
 - [Whitepaper draft](./whitepaper.md)
 - [Roadmap](./ROADMAP.md)
 - [Pi Testnet repository](https://github.com/v4lm1r83/tokenphitestnet)
+- [Official logo](./assets/phi-logo.png)
