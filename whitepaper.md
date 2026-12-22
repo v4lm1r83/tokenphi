@@ -64,7 +64,7 @@ The planned maximum supply is fixed at **161,803,398 PHI**, derived from φ ≈ 
 - **App rewards (50%)** will be released gradually for verified learning and participation, with per-user and per-period caps enforced by the backend.
 - **Ecosystem and partnerships (20%)** may support content, translations, schools, communities and future integrations.
 - **Future liquidity (15%)** is reserved for an official Pi launch mechanism, such as Launchpad or DEX liquidity, under the Pi rules in force at that time.
-- **Team and development (10%)** will use gradual vesting over 24 to 36 months, beginning only after the application is working. The exact vesting schedule must be published before any Mainnet launch.
+- **Team and development (10%)** is reserved for the project team and development. No release schedule is defined in this version; future decisions about holding, using or selling this allocation remain with the project owner, subject to Pi Network rules and applicable law.
 - **Project reserve (5%)** may cover contingencies, audits and operating costs, with public reporting of its use.
 
 ### Issuance rules
@@ -104,7 +104,7 @@ The planned maximum supply is fixed at **161,803,398 PHI**, derived from φ ≈ 
 
 ### Phase 4 — Mainnet preparation
 
-- Complete the whitepaper and publish the exact vesting schedule
+- Complete the whitepaper and review the final allocation terms
 - Publish the official website
 - Demonstrate a working product and real utility
 - Review the current Pi Launchpad rules before any Mainnet launch
