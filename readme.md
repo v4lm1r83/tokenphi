@@ -25,7 +25,7 @@ Planned maximum supply: **161,803,398 PHI**, derived from φ ≈ 1.6180339887.
 - 50% — App rewards for lessons, missions and challenges
 - 20% — Ecosystem and partnerships
 - 15% — Future liquidity
-- 10% — Team and development, with gradual vesting
+- 10% — Team and development
 - 5% — Project reserve
 
 Issuer and distributor addresses will be published after Pi Testnet testing. PHI has not been launched on Pi Mainnet.
