@@ -18,13 +18,23 @@ Whoever dares to understand Phi does not simply unravel a formula: a veil or vei
 
 PHI is being developed for the Pi Network. For now, Pi Network is the only network planned for this project.
 
-Token issuance details, including issuer, distributor, supply and distribution, will be published after testing on Pi Testnet.
+## Supply and distribution
+
+Planned maximum supply: **161,803,398 PHI**, derived from φ ≈ 1.6180339887.
+
+- 50% — App rewards for lessons, missions and challenges
+- 20% — Ecosystem and partnerships
+- 15% — Future liquidity
+- 10% — Team and development, with gradual vesting
+- 5% — Project reserve
+
+Issuer and distributor addresses will be published after Pi Testnet testing. PHI has not been launched on Pi Mainnet.
 
 ## Proposed utility
 
 The initial product direction is an educational Pi app about Phi and the golden ratio, with lessons, missions, challenges, progress tracking and PHI rewards for verified learning and participation.
 
-PHI has not been launched on Pi Mainnet. The project is following a product-first path: build and test on Pi Testnet before preparing any Mainnet launch.
+The project is following a product-first path: build and test on Pi Testnet before preparing any Mainnet launch.
 
 ## Project documents
 
